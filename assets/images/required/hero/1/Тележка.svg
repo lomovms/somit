@@ -1,0 +1,44 @@
+<svg width="150" height="147" viewBox="0 0 150 147" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="&#208;&#162;&#208;&#181;&#208;&#187;&#208;&#181;&#208;&#182;&#208;&#186;&#208;&#176;">
+<rect id="Rectangle 68" x="125.317" y="22.28" width="8.0582" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 69" x="107.304" y="22.28" width="8.0582" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 70" x="88.8179" y="22.28" width="8.0582" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 71" x="51.8449" y="22.28" width="8.53221" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 72" x="32.8845" y="22.28" width="9.00622" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 73" x="15.346" y="22.3275" width="8.0582" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<rect id="Rectangle 74" x="70.3314" y="22.3749" width="8.0582" height="67.3097" rx="0.474012" fill="var(--main-fill-color)"/>
+<g id="Mask group">
+<mask id="mask0_3001_113429" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="150" height="147">
+<rect id="&#208;&#162;&#208;&#181;&#208;&#187;&#208;&#181;&#208;&#182;&#208;&#186;&#208;&#176; 1" x="0.651672" y="0.37915" width="148.84" height="145.996" fill="url(#pattern0_3001_113429)"/>
+</mask>
+<g mask="url(#mask0_3001_113429)">
+<rect id="Rectangle 72_2" x="0.651672" y="0.37915" width="145.048" height="145.996" fill="var(--main-fill-color)"/>
+</g>
+</g>
+<g id="Frame 21" clip-path="url(#clip0_3001_113429)">
+<rect id="Rectangle 159" x="133.849" y="110.92" width="32.7068" height="118.029" transform="rotate(90 133.849 110.92)" fill="white"/>
+<g id="Mask group_2">
+<mask id="mask1_3001_113429" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="150" height="147">
+<rect id="&#208;&#162;&#208;&#181;&#208;&#187;&#208;&#181;&#208;&#182;&#208;&#186;&#208;&#176; 1_2" x="0.651611" y="0.379181" width="148.84" height="145.996" fill="url(#pattern1_3001_113429)"/>
+</mask>
+<g mask="url(#mask1_3001_113429)">
+<rect id="Rectangle 72_3" x="0.651611" y="0.379181" width="145.048" height="145.996" fill="var(--main-fill-color)"/>
+</g>
+</g>
+</g>
+<path id="Vector" d="M2.31068 57.6413C2.0489 57.6413 1.83669 57.4291 1.83669 57.1673C1.83669 56.9055 2.0489 56.6933 2.31068 56.6933V56.9303V57.4043V57.6413Z" fill="var(--main-fill-color)" stroke="var(--main-fill-color)" stroke-width="0.474012"/>
+</g>
+<defs>
+<pattern id="pattern0_3001_113429" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_3001_113429" transform="scale(0.00318471 0.00324675)"/>
+</pattern>
+<pattern id="pattern1_3001_113429" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image1_3001_113429" transform="matrix(0.00186916 0 0 0.0016 -0.2 -0.1568)"/>
+</pattern>
+<clipPath id="clip0_3001_113429">
+<rect width="117.555" height="31.7588" fill="white" transform="translate(15.8201 110.92)"/>
+</clipPath>
+<image xmlns="http://www.w3.org/2000/svg" id="image0_3001_113429" data-name="Ð¢ÐµÐ»ÐµÐ¶ÐºÐ° 1.png" width="314" height="308" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="тележка">
+<image xmlns="http://www.w3.org/2000/svg" id="image1_3001_113429" data-name="Ð¢ÐµÐ»ÐµÐ¶ÐºÐ°.png" width="903" height="882" preserveAspectRatio="none" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="тележка2">
+</defs>
+</svg>

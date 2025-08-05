@@ -1,0 +1,65 @@
+<svg width="234" height="161" viewBox="0 0 234 161" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g clip-path="url(#clip0_1072_125043)">
+<mask id="mask0_1072_125043" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="234" height="161">
+<rect x="233.645" y="160.824" width="232.917" height="160.732" transform="rotate(-180 233.645 160.824)" fill="url(#pattern0_1072_125043)"/>
+</mask>
+<g mask="url(#mask0_1072_125043)">
+<rect x="-6.19922" y="166.961" width="174.325" height="247.037" transform="rotate(-90 -6.19922 166.961)" fill="var(--main-fill-color)"/>
+</g>
+</g>
+<rect x="1.00977" y="153.07" width="10.5745" height="222.064" rx="0.704966" transform="rotate(-90 1.00977 153.07)" fill="var(--main-fill-color)"/>
+<g clip-path="url(#clip1_1072_125043)">
+<mask id="mask1_1072_125043" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="234" height="161">
+<rect x="233.646" y="160.824" width="232.917" height="160.732" transform="rotate(-180 233.646 160.824)" fill="url(#pattern1_1072_125043)"/>
+</mask>
+<g mask="url(#mask1_1072_125043)">
+<rect x="-6.19727" y="166.961" width="174.325" height="247.037" transform="rotate(-90 -6.19727 166.961)" fill="white"/>
+</g>
+</g>
+<rect x="1.00977" y="85.3933" width="9.86952" height="222.064" rx="0.704966" transform="rotate(-90 1.00977 85.3933)" fill="var(--main-fill-color)"/>
+<g clip-path="url(#clip2_1072_125043)">
+<mask id="mask2_1072_125043" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="234" height="161">
+<rect x="233.646" y="160.824" width="232.917" height="160.732" transform="rotate(-180 233.646 160.824)" fill="url(#pattern2_1072_125043)"/>
+</mask>
+<g mask="url(#mask2_1072_125043)">
+<rect x="-6.19727" y="166.961" width="174.325" height="247.037" transform="rotate(-90 -6.19727 166.961)" fill="white"/>
+</g>
+</g>
+<rect x="1.00977" y="18.4214" width="9.86952" height="222.064" rx="0.704966" transform="rotate(-90 1.00977 18.4214)" fill="var(--main-fill-color)"/>
+<g clip-path="url(#clip3_1072_125043)">
+<mask id="mask3_1072_125043" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="234" height="161">
+<rect x="233.646" y="160.824" width="232.917" height="160.732" transform="rotate(-180 233.646 160.824)" fill="url(#pattern3_1072_125043)"/>
+</mask>
+<g mask="url(#mask3_1072_125043)">
+<rect x="-6.19727" y="166.961" width="174.325" height="247.037" transform="rotate(-90 -6.19727 166.961)" fill="white"/>
+</g>
+</g>
+<path d="M217.679 159.307L17.9516 159.307M217.679 92.2693L17.9516 92.2693M127.02 23.7469V71.5179M30.5542 53.0429V64.6558M8.38424 26.7491L8.38424 52.4821M8.38424 93.259V133.244M22.8343 51.8223H27.519M219.131 154.094V157.789M219.131 138.259V141.954M219.131 87.0567V90.7517M219.131 70.4292V74.1242M219.131 19.689V23.384M219.131 3.52342V7.21841" stroke="var(--main-fill-color)" stroke-width="0.32991"/>
+<defs>
+<pattern id="pattern0_1072_125043" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1072_125043" transform="matrix(0.000566572 0 0 0.000821018 -0.00339943 -0.0180624)"/>
+</pattern>
+<pattern id="pattern1_1072_125043" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1072_125043" transform="matrix(0.000566572 0 0 0.000821018 -0.00339943 -0.0180624)"/>
+</pattern>
+<pattern id="pattern2_1072_125043" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1072_125043" transform="matrix(0.000566572 0 0 0.000821018 -0.00339943 -0.0180624)"/>
+</pattern>
+<pattern id="pattern3_1072_125043" patternContentUnits="objectBoundingBox" width="1" height="1">
+<use xlink:href="#image0_1072_125043" transform="matrix(0.000566572 0 0 0.000821018 -0.00339943 -0.0180624)"/>
+</pattern>
+<clipPath id="clip0_1072_125043">
+<rect width="232.917" height="160.732" fill="white" transform="matrix(-1 0 0 -1 233.648 160.824)"/>
+</clipPath>
+<clipPath id="clip1_1072_125043">
+<rect width="222.064" height="10.5745" fill="white" transform="matrix(-1 0 0 -1 223.072 153.07)"/>
+</clipPath>
+<clipPath id="clip2_1072_125043">
+<rect width="222.064" height="9.86952" fill="white" transform="matrix(-1 0 0 -1 223.072 85.3933)"/>
+</clipPath>
+<clipPath id="clip3_1072_125043">
+<rect width="222.064" height="9.86952" fill="white" transform="matrix(-1 0 0 -1 223.072 18.4214)"/>
+</clipPath>
+<image id="image0_1072_125043" width="1781" height="1247" preserveAspectRatio="none" xlink:href="./assets/images/required/hero/1/4.png">
+</defs>
+</svg>
